@@ -2,7 +2,7 @@
 
 ## Summary
 
-oCMS follows [Semantic Versioning](https://semver.org) and records every release in [Keep-a-Changelog](https://keepachangelog.com) format. Development progressed from an initial release on 2026-01-31 (0.0.0) through 0.18.1 on 2026-04-14 — roughly 19 releases in ~10 weeks. Version 0.13.0 is not present in the changelog.
+oCMS follows [Semantic Versioning](https://semver.org) and records every release in [Keep-a-Changelog](https://keepachangelog.com) format. Development progressed from an initial release on 2026-01-31 (0.0.0) through 0.38.0 on 2026-12-20. Version 0.13.0 is not present in the changelog.
 
 ## Version arc
 
@@ -29,10 +29,14 @@ oCMS follows [Semantic Versioning](https://semver.org) and records every release
 | 0.17.0 | 2026-04-08 | Structured API event logging; Sentinel honeypot auto-ban; trusted-proxy-aware IP resolution replacing chi `RealIP`. |
 | 0.18.0 | 2026-04-09 | Medium-style read/engagement analytics with retention reports. |
 | 0.18.1 | 2026-04-14 | Dependency updates; embed-proxy token fixes; extensive XSS and data-protection hardenings. |
+| 0.19.0–0.24.0 | 2026-04-20 to 2026-10-01 | REST API v2 migration, local CLI, Linux ARM64 support and more import sources. |
+| 0.25.0–0.30.0 | 2026-10-07 to 2026-10-24 | MCP, feeds, theme import, UTC timestamps and production two-factor authentication. |
+| 0.31.0–0.37.0 | 2026-11-04 to 2026-12-19 | Authoring, deployment, caching and startup improvements. |
+| 0.38.0 | 2026-12-20 | Stable blog pagination, publication times, [Rattle regression tests](formal-verification-with-rattle.md) and database copy fixes. |
 
 ## Supported versions
 
-Per [sources/security.md](../sources/security.md), the officially supported lines are **0.14.x** and **0.12.x**. This table has not been updated to cover 0.15.x through 0.18.x — see the contradiction note on [entities/ocms.md](../entities/ocms.md).
+Per [sources/security.md](../sources/security.md), the officially supported lines are **0.14.x** and **0.12.x**. This table has not been updated to cover 0.15.x through 0.38.x — see the contradiction note on [entities/ocms.md](../entities/ocms.md).
 
 ## Notable breaking changes
 

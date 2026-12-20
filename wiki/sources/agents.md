@@ -10,6 +10,11 @@ Short repo-guidelines document for AI coding agents working on oCMS. Lists:
 - **Testing.** Go standard `testing` package. Run with `OCMS_SESSION_SECRET=test-secret-key-32-bytes-long!!! go test ./...` or `make test`. Cover new handlers, middleware, store queries, module behavior, and permission/security paths.
 - **Commits & PRs.** Imperative subject lines, short and specific (example style: `Add CSP nonce wiring`, `Fix code quality issues`). PRs must include purpose, key changes, test evidence, linked issues; UI/template/theme changes need screenshots. Run `make check-no-absolute-paths` to catch committed local paths (`/Users/…`, `/home/…`, `C:\Users\…`).
 
+For [blog pagination and Recent Posts](../topics/formal-verification-with-rattle.md),
+run the focused store and handler tests. Preserve the independent Rattle
+answers while diagnosing mismatches. Only a trusted, optional live reference
+uses `OCMS_RATTLE_FEED`. Go tests cover eligibility and publication times.
+
 AGENTS.md is deliberately terse — a quick-reference overlay on top of the richer `CLAUDE.md`.
 
 ## Sources

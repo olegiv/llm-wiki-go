@@ -18,6 +18,15 @@ Claude Code workflow and architecture guide for oCMS contributors. Documents:
 - **Wiki sync requirement.** Editing any `docs/*.md`, `README.md`, `SECURITY.md`, or `CONTRIBUTING.md` requires updating the corresponding `wiki/*.md` page and running `/update-wiki`.
 - **Seven sub-agents** (`test-runner`, `db-manager`, `api-developer`, `module-developer`, `security-auditor`, `code-quality-auditor`, `frontend-developer`) and **14 slash commands** (`/test`, `/build`, `/migrate`, `/sqlc-generate`, `/dev-server`, `/api-test`, `/security-audit`, `/code-quality`, `/commit-prepare`, `/templui-add`, `/templui-list`, `/update-wiki`, `/clean`, `/fly-deploy`).
 
+## Blog pagination and Recent Posts
+
+The [Rattle checks](../topics/formal-verification-with-rattle.md) cover
+302 requests across 52 eligible article sets. Start with
+`TestBlogRattleReference` for incorrect ordering, then the eligibility,
+publication and sidebar tests for dates and visibility. Preserve the
+fixture during diagnosis. An intentional rule change starts with reviewing
+the formal specification and proofs.
+
 ## Sources
 
 - Origin: `raw/ocms-go.core/top-level/CLAUDE.md`

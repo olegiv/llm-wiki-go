@@ -1,5 +1,16 @@
 # Change Log
 
+## 2026-12-20 — Blog pagination and the Rattle reference
+
+Refreshed the Rattle sections of the README, AGENTS, CLAUDE, changelog,
+wiki Home and sidebar source notes from the linked oCMS checkout. The
+[new topic](topics/formal-verification-with-rattle.md) explains which
+properties the proof covers, how to run the tests and how to diagnose
+a mismatch. Linked it from the index, oCMS entity, content management and
+release history. Updated the version context through v0.38.0 and kept the
+existing support policy discrepancy visible. Other topics retain their
+earlier coverage. The raw source links are unchanged.
+
 ## 2026-04-15 — Batch 10: import/export, Contributing, _Sidebar
 
 Ingested 4 files: `docs/import-export.md`, `wiki/Import-Export.md`, `wiki/Contributing.md`, `wiki/_Sidebar.md`.

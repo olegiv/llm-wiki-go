@@ -2,7 +2,7 @@
 
 Compiled knowledge about [oCMS](entities/ocms.md), the sample project for this wiki. Every page traces back through its `## Sources` section to `raw/ocms-go.core/`.
 
-**Compiled:** 2026-04-15 from `ocms-go.core` @ HEAD.
+**Compiled:** 2026-12-20 for [Rattle and blog pagination](topics/formal-verification-with-rattle.md) in oCMS v0.38.0 and its documentation updates. The wider collection dates from 2026-04-15.
 **Source files:** 68 (top-level docs, `docs/`, `wiki/`). See [log.md](log.md) for ingest history.
 
 ## Entities
@@ -30,6 +30,7 @@ Compiled knowledge about [oCMS](entities/ocms.md), the sample project for this w
 - [CSRF protection](topics/csrf.md)
 - [Demo mode](topics/demo-mode.md)
 - [Deployment](topics/deployment.md)
+- [Formal verification with Rattle](topics/formal-verification-with-rattle.md) — blog ordering, publication boundaries and regression tests
 - [GeoIP](topics/geoip.md)
 - [Getting started](topics/getting-started.md)
 - [hCaptcha](topics/hcaptcha.md)

@@ -12,6 +12,14 @@ The content pipeline revolves around the [Page](../entities/page.md) entity. Pag
 4. Save creates a new version. Publish flips the draft to published; schedule with `scheduled_at` to auto-publish later.
 5. Admins and editors can preview drafts at any time (rendered `noindex, nofollow` since 0.11.0).
 
+## Blog pagination and Recent Posts
+
+As of v0.38.0, a post marked published still waits for its publication
+time. Listings and Recent Posts order eligible posts newest first, put
+undated posts last and break ties by descending ID. The
+[Rattle reference](formal-verification-with-rattle.md) checks the order.
+Separate tests cover publication times and language filters.
+
 ## Versioning
 
 - Every save creates a Page version row.

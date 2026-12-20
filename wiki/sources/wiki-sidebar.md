@@ -2,21 +2,15 @@
 
 ## Summary
 
-Navigation sidebar for the GitHub wiki — no H1 in the original; the first line is bold-wrapped `Home` link. It groups wiki pages into nine navigation sections:
+The sidebar links directly to [Formal Verification with Rattle](https://github.com/olegiv/ocms-go/wiki/Formal-Verification-with-Rattle)
+beside Contributing. The [compiled topic](../topics/formal-verification-with-rattle.md)
+summarizes the checks and links to the test inputs.
 
-- **Getting Started** — Getting Started, Configuration, Docker.
-- **Core Features** — Content Management, Media Library, Taxonomy, Menu Builder, Forms, Multi-Language, SEO.
-- **Administration** — Admin Interface, Import-Export, Caching, Scheduler.
-- **API & Integrations** — REST API, Webhooks.
-- **Security** — Security, Login Security, CSRF Protection, hCaptcha, GeoIP.
-- **Theme Development** — Theme System.
-- **Module Development** — Module System, Internationalization.
-- **Built-in Modules** — Module: Sentinel, Module: Developer, Module: DB Manager, Module: Informer, Module: Demo Mode.
-- **Deployment** — Deployment, Reverse Proxy, Deploy: Fly.io, Deploy: Ubuntu Plesk.
-
-Also links Contributing at the bottom.
-
-The "Built-in Modules" sidebar list matches five of the eleven on-disk `modules/` directories. Same discrepancy documented on [topics/module-system.md](../topics/module-system.md) — analytics_ext / analytics_int / embed / example / hcaptcha / migrator / privacy are not represented in the sidebar, and "Demo Mode" is in the sidebar but has no `modules/` directory.
+The main groups cover setup, features, administration, API integrations,
+security, themes, module development, built-in modules and deployment.
+The December snapshot lists both analytics modules, Embed, the migrator,
+Privacy, MCP and other modules absent from the earlier navigation summary.
+The [module system topic](../topics/module-system.md) records the earlier comparison.
 
 ## Sources
 
