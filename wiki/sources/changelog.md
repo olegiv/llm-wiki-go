@@ -2,7 +2,7 @@
 
 ## Summary
 
-Keep-a-Changelog-formatted history of oCMS releases from **0.0.0** (2026-01-31) through **0.18.1** (2026-04-14). Contains Added / Changed / Fixed / Security sections per version plus `[Unreleased]` header.
+Keep-a-Changelog-formatted history of oCMS releases from **0.0.0** (2026-01-31) through **0.38.0** (2026-12-20). Contains Added / Changed / Fixed / Security sections per version plus `[Unreleased]` header.
 
 ### Feature arcs by version
 
@@ -25,8 +25,12 @@ Keep-a-Changelog-formatted history of oCMS releases from **0.0.0** (2026-01-31) 
 - **0.17.0** — Structured API event logging, Sentinel honeypot auto-ban, trusted-proxy-aware IP resolution replacing chi `RealIP`.
 - **0.18.0** — Medium-style read/engagement analytics with retention reports.
 - **0.18.1** — Dependency bumps, embed-proxy token fixes, extensive XSS and data-protection hardenings.
+- **0.19.0–0.24.0** — API v2 migration, agent discovery, the local CLI, Linux ARM64 releases and more import sources.
+- **0.25.0–0.30.0** — Optional MCP server, feeds, theme import, UTC timestamp migration and production two-factor authentication.
+- **0.31.0–0.37.0** — Editorial review, deployment tools, demo, caching and local startup improvements.
+- **0.38.0** — Blog pagination, publication cutoffs and Recent Posts now use consistent selection rules. [Rattle verification](../topics/formal-verification-with-rattle.md) supplied 302 independent answers for Go regression tests. See #261 and #263.
 
-Note: version 0.13.0 does not appear in the changelog.
+Version 0.13.0 does not appear in the changelog.
 
 ## Sources
 

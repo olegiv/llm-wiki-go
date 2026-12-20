@@ -6,9 +6,9 @@ oCMS is a lightweight Go content management system by Oleg Ivanchenko. It bundle
 
 ## Key facts
 
-- **Current version:** 0.18.1 (2026-04-14).
+- **Release covered** — 0.38.0 (2026-12-20).
 - **License:** GPL-3.0-or-later.
-- **Go toolchain:** 1.26 or later (enforced — see [sources/claude.md](../sources/claude.md)).
+- **Go toolchain** — Go 1.27.5 or later for this release. See the [README](../sources/readme.md).
 - **Storage:** SQLite via sqlc and goose. All database access goes through generated code in `internal/store/`.
 - **Templates:** [templ](https://templ.guide) for type-safe Go HTML.
 - **Frontend:** HTMX + Alpine.js with TinyMCE 8 rich editor and a custom SCSS framework.
@@ -34,6 +34,7 @@ Per [sources/security.md](../sources/security.md), three roles exist: **Admin**,
 - [Architecture layers](../topics/architecture-layers.md)
 - [Configuration](../topics/configuration.md)
 - [Content management](../topics/content-management.md)
+- [Formal verification with Rattle](../topics/formal-verification-with-rattle.md)
 - [Admin interface](../topics/admin-interface.md)
 - [Getting started](../topics/getting-started.md)
 - [Release history](../topics/release-history.md)
@@ -43,9 +44,9 @@ Per [sources/security.md](../sources/security.md), three roles exist: **Admin**,
 
 ### Supported versions
 - [sources/security.md](../sources/security.md): "0.14.x and 0.12.x" are supported; "< 0.12" is unsupported.
-- [sources/changelog.md](../sources/changelog.md): Current release is 0.18.1 (2026-04-14); 0.15.0, 0.16.0, 0.17.0, and 0.18.0 all shipped between 2026-02-05 and 2026-04-09.
+- [Release notes](../sources/changelog.md) record releases through 0.38.0 on 2026-12-20.
 
-The `SECURITY.md` supported-versions table is stale — it predates the 0.15.x–0.18.x series.
+The support table does not specify coverage for these newer versions.
 
 ### Role count phrasing
 - [sources/readme.md](../sources/readme.md) describes user management as "admin/editor" (two).
@@ -55,7 +56,7 @@ Probable resolution: README describes the admin UI's user management screen (whi
 
 ## Open questions
 
-- Which versions are actually supported today? The `SECURITY.md` table likely needs an update to cover 0.17.x and 0.18.x.
+- Which releases after 0.14.x receive support? The release history alone cannot establish the support policy.
 
 ## Sources
 
